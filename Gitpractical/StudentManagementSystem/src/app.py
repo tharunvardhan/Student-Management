@@ -2,7 +2,7 @@ def welcome():
     print("Welcome to Student Management System")
 
 def display_student():
-    print("Student Name: Sumit")
+    print("Student Name: Tharun")
     print("Course: Data Science")
 
 def display_student_marks():
